@@ -4,7 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Marvel Mart</title>
+
+<title>Marvel Store</title>
 
 <style>
 * {
@@ -15,183 +16,185 @@
 }
 
 body {
-    background: #101010;
-    color: white;
+    background: #f1f3f6;
 }
 
 /* HEADER */
+
 header {
-    background: #172337;
-    padding: 18px 5%;
+    background: #131921;
+    color: white;
+    padding: 18px 6%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 15px;
     flex-wrap: wrap;
+    gap: 15px;
 }
 
 .logo {
-    color: #ff3030;
-    font-size: 30px;
+    font-size: 28px;
     font-weight: bold;
+    color: #ff3030;
 }
 
 .search {
-    width: 40%;
-    padding: 13px;
-    border-radius: 5px;
+    display: flex;
+    flex: 1;
+    max-width: 450px;
+}
+
+.search input {
+    width: 100%;
+    padding: 12px;
     border: none;
+    outline: none;
+}
+
+.search button {
+    padding: 12px 18px;
+    background: #ffcc00;
+    border: none;
+    cursor: pointer;
 }
 
 .cart {
-    background: #ffcc00;
-    color: black;
-    padding: 12px 20px;
-    border: none;
-    border-radius: 5px;
+    font-size: 18px;
     font-weight: bold;
 }
 
 /* NAVIGATION */
+
 nav {
-    background: #252525;
-    padding: 16px;
+    background: #232f3e;
+    padding: 15px;
     text-align: center;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 20px;
-    font-weight: bold;
+    margin: 0 18px;
+    font-size: 15px;
 }
 
-/* HERO */
+nav a:hover {
+    color: #ffcc00;
+}
+
+/* HERO SECTION */
+
 .hero {
-    min-height: 420px;
-    background:
-    linear-gradient(90deg,
-    rgba(0,0,0,.95),
-    rgba(100,0,0,.45)),
-    url("https://images.unsplash.com/photo-1535223289827-42f1e9919769");
-    background-size: cover;
-    background-position: center;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 60px 8%;
+    background: linear-gradient(120deg, #160000, #740000, #111);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
 }
 
 .hero h1 {
-    font-size: 55px;
-    color: #ff3030;
+    font-size: 48px;
+    margin-bottom: 15px;
 }
 
 .hero p {
-    font-size: 21px;
-    margin-top: 15px;
+    font-size: 18px;
+    margin-bottom: 25px;
 }
 
 .hero button {
-    width: 160px;
-    padding: 14px;
-    margin-top: 25px;
-    background: #e62429;
+    padding: 14px 30px;
+    background: #ff3030;
     border: none;
     color: white;
-    font-weight: bold;
+    font-size: 17px;
     cursor: pointer;
-}
-
-/* SECTION */
-.section {
-    padding: 40px 6%;
-}
-
-.section h2 {
-    font-size: 30px;
-    margin-bottom: 25px;
-    border-left: 5px solid red;
-    padding-left: 12px;
+    border-radius: 5px;
 }
 
 /* PRODUCTS */
+
+.section-title {
+    text-align: center;
+    margin: 35px 0 25px;
+    font-size: 30px;
+    color: #222;
+}
+
 .products {
     display: grid;
-    grid-template-columns:
-    repeat(auto-fit,minmax(220px,1fr));
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
     gap: 25px;
+    padding: 20px 6%;
 }
 
 .product {
-    background: #202020;
-    border-radius: 12px;
-    overflow: hidden;
+    background: white;
     text-align: center;
-    padding-bottom: 20px;
-    transition: .3s;
-    border: 1px solid #393939;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
 }
 
 .product:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 5px 25px #ff000055;
+    transform: translateY(-6px);
 }
 
 .product img {
     width: 100%;
-    height: 250px;
-    object-fit: cover;
-    background: #303030;
+    height: 220px;
+    object-fit: contain;
 }
 
 .product h3 {
-    margin: 15px;
-    font-size: 21px;
+    margin: 12px 0;
 }
 
 .price {
-    color: #00ff88;
-    font-size: 22px;
+    color: #087c35;
+    font-size: 21px;
     font-weight: bold;
+    margin: 12px;
 }
 
 .product button {
-    background: #e62429;
-    color: white;
+    padding: 11px 16px;
     border: none;
-    padding: 12px 25px;
-    margin-top: 15px;
-    border-radius: 5px;
+    background: #ffcc00;
     cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    margin: 4px;
+}
+
+.product button:hover {
+    background: #ff9900;
 }
 
 /* FOOTER */
+
 footer {
-    background: #080808;
-    padding: 35px;
+    background: #131921;
+    color: white;
     text-align: center;
-    color: #aaa;
+    padding: 25px;
     margin-top: 40px;
 }
 
 /* MOBILE */
-@media(max-width:600px) {
-    .logo {
-        font-size: 23px;
-    }
 
-    .search {
-        width: 100%;
+@media(max-width:600px) {
+    header {
+        justify-content: center;
     }
 
     .hero h1 {
-        font-size: 35px;
+        font-size: 32px;
     }
 
     nav a {
-        margin: 7px;
-        font-size: 13px;
+        display: inline-block;
+        margin: 8px;
     }
 }
 </style>
@@ -199,96 +202,181 @@ footer {
 
 <body>
 
+<!-- HEADER -->
+
 <header>
-    <div class="logo">MARVEL MART</div>
 
-    <input class="search"
-    placeholder="Search your favourite superhero...">
+    <div class="logo">MARVEL STORE</div>
 
-    <button class="cart">🛒 My Cart</button>
+    <div class="search">
+        <input type="text" id="searchInput"
+        placeholder="Search Marvel products...">
+        <button onclick="searchProducts()">Search</button>
+    </div>
+
+    <div class="cart">
+        🛒 Cart: <span id="cartCount">0</span>
+    </div>
+
 </header>
 
+<!-- NAVIGATION -->
+
 <nav>
-    <a href="#">HOME</a>
-    <a href="#heroes">SUPERHEROES</a>
-    <a href="#figures">ACTION FIGURES</a>
-    <a href="#contact">CONTACT</a>
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#products">Avengers</a>
+    <a href="#products">Figures</a>
+    <a href="#footer">Contact</a>
 </nav>
 
+<!-- HERO -->
+
 <section class="hero">
-    <h1>ENTER THE MARVEL UNIVERSE</h1>
 
-    <p>Discover your favourite superheroes.</p>
+    <h1>WELCOME TO MARVEL STORE</h1>
 
-    <p>Collect. Explore. Experience Marvel.</p>
+    <p>Your Favourite Marvel Heroes, All in One Place!</p>
 
-    <button onclick="document.getElementById('heroes').scrollIntoView({behavior:'smooth'})">
-        SHOP NOW
+    <button onclick="document.getElementById('products').scrollIntoView()">
+        Shop Now
     </button>
+
 </section>
 
-<section class="section" id="heroes">
+<!-- PRODUCTS -->
 
-    <h2>🔥 POPULAR SUPERHEROES</h2>
+<h2 class="section-title" id="products">
+    🔥 Marvel Best Sellers
+</h2>
 
-    <div class="products">
+<div class="products">
 
-        <div class="product">
-            <img src="https://placehold.co/400x450/222/ff3333?text=IRON+MAN"
-            alt="Iron Man">
-            <h3>Iron Man</h3>
-            <p class="price">₹1,499</p>
-            <button>Add to Cart</button>
-        </div>
-
-        <div class="product">
-            <img src="https://placehold.co/400x450/222/ffffff?text=SPIDER-MAN"
-            alt="Spider Man">
-            <h3>Spider-Man</h3>
-            <p class="price">₹999</p>
-            <button>Add to Cart</button>
-        </div>
-
-        <div class="product">
-            <img src="https://placehold.co/400x450/222/ffffff?text=THOR"
-            alt="Thor">
-            <h3>Thor</h3>
-            <p class="price">₹1,299</p>
-            <button>Add to Cart</button>
-        </div>
-
-        <div class="product">
-            <img src="https://placehold.co/400x450/222/00ff00?text=HULK"
-            alt="Hulk">
-            <h3>Hulk</h3>
-            <p class="price">₹1,199</p>
-            <button>Add to Cart</button>
-        </div>
-
-        <div class="product">
-            <img src="https://placehold.co/400x450/222/ffffff?text=CAPTAIN+AMERICA"
-            alt="Captain America">
-            <h3>Captain America</h3>
-            <p class="price">₹1,099</p>
-            <button>Add to Cart</button>
-        </div>
-
-        <div class="product">
-            <img src="https://placehold.co/400x450/222/aa66ff?text=THANOS"
-            alt="Thanos">
-            <h3>Thanos</h3>
-            <p class="price">₹1,599</p>
-            <button>Add to Cart</button>
-        </div>
-
+    <div class="product">
+        <img src="https://placehold.co/300x220/eeeeee/222222?text=Iron+Man"
+        alt="Iron Man">
+        <h3>Iron Man Figure</h3>
+        <p class="price">₹1,499</p>
+        <button onclick="addToCart('Iron Man Figure')">
+            Add to Cart
+        </button>
+        <button onclick="orderNow('Iron Man Figure')">
+            Order Now
+        </button>
     </div>
-</section>
 
-<footer id="contact">
-    <h2>MARVEL MART</h2>
-    <p>Your Ultimate Superhero Shopping Destination</p>
-    <p>© 2026 Marvel Mart. Fan-made demo website.</p>
+    <div class="product">
+        <img src="https://placehold.co/300x220/eeeeee/222222?text=Spider-Man"
+        alt="Spider Man">
+        <h3>Spider-Man Figure</h3>
+        <p class="price">₹999</p>
+        <button onclick="addToCart('Spider-Man Figure')">
+            Add to Cart
+        </button>
+        <button onclick="orderNow('Spider-Man Figure')">
+            Order Now
+        </button>
+    </div>
+
+    <div class="product">
+        <img src="https://placehold.co/300x220/eeeeee/222222?text=Thor"
+        alt="Thor">
+        <h3>Thor Hammer</h3>
+        <p class="price">₹1,299</p>
+        <button onclick="addToCart('Thor Hammer')">
+            Add to Cart
+        </button>
+        <button onclick="orderNow('Thor Hammer')">
+            Order Now
+        </button>
+    </div>
+
+    <div class="product">
+        <img src="https://placehold.co/300x220/eeeeee/222222?text=Captain+America"
+        alt="Captain America">
+        <h3>Captain America Shield</h3>
+        <p class="price">₹1,799</p>
+        <button onclick="addToCart('Captain America Shield')">
+            Add to Cart
+        </button>
+        <button onclick="orderNow('Captain America Shield')">
+            Order Now
+        </button>
+    </div>
+
+    <div class="product">
+        <img src="https://placehold.co/300x220/eeeeee/222222?text=Hulk"
+        alt="Hulk">
+        <h3>Hulk Figure</h3>
+        <p class="price">₹1,099</p>
+        <button onclick="addToCart('Hulk Figure')">
+            Add to Cart
+        </button>
+        <button onclick="orderNow('Hulk Figure')">
+            Order Now
+        </button>
+    </div>
+
+    <div class="product">
+        <img src="https://placehold.co/300x220/eeeeee/222222?text=Thanos"
+        alt="Thanos">
+        <h3>Thanos Figure</h3>
+        <p class="price">₹1,599</p>
+        <button onclick="addToCart('Thanos Figure')">
+            Add to Cart
+        </button>
+        <button onclick="orderNow('Thanos Figure')">
+            Order Now
+        </button>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer id="footer">
+    <h2>MARVEL STORE</h2>
+    <p>Marvel Collectibles | Figures | Accessories</p>
+    <p>© 2026 Marvel Store. Demo Shopping Website.</p>
 </footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+let cart = 0;
+
+function addToCart(product) {
+    cart++;
+    document.getElementById("cartCount").innerText = cart;
+    alert(product + " added to your cart!");
+}
+
+function orderNow(product) {
+    alert("You selected " + product +
+    ". This is a demo website. No real order has been placed.");
+}
+
+function searchProducts() {
+
+    let input = document.getElementById("searchInput")
+    .value.toLowerCase();
+
+    let products = document.querySelectorAll(".product");
+
+    products.forEach(function(item) {
+
+        let name = item.querySelector("h3")
+        .innerText.toLowerCase();
+
+        item.style.display =
+        name.includes(input) ? "block" : "none";
+
+    });
+
+}
+
+</script>
 
 </body>
 </html>
